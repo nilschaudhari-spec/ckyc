@@ -1,6 +1,6 @@
 # CERSAI CKYCRR 2.0 – ASP.NET Core Client API
 
-ASP.NET Core 9 Web API that integrates with **Central KYC Record Registry (CKYCRR 2.0)** provided by CERSAI.
+ASP.NET Core 10 Web API that integrates with **Central KYC Record Registry (CKYCRR 2.0)** provided by CERSAI.
 
 - **mTLS** (client certificate) on every outbound call  
 - **OAuth 2.0** client-credentials token management with in-memory cache  
